@@ -16,9 +16,11 @@ I can take a puzzling bug report, narrow it down to a small example and write a 
 ## Proof of work
 
 - In [regllm](https://github.com/esploro-group/regllm/pull/290), I improved errors for invalid Lexcore input. A non-string text field now points to the offending row, and a decoding failure identifies the file.
-- In [Faraday-Live](https://github.com/4onv/Faraday-Live), a Cosmo Hacks project, students can trace a dark LED back to a jumper one row out of place, move it and measure what changed.
+- I fixed a [regllm build issue](https://github.com/esploro-group/regllm/pull/321) where a command could succeed without reading the files the user specified. It now lists all the flags that need a named source before writing any output.
 
 ## Experience
+
+In Faraday-Live, a Cosmo Hacks project, students can trace a dark LED back to a jumper one row out of place, move it and measure what changed.
 
 At HackTheFashion Global ’26, I worked on CycleFashion, a campus clothing exchange. If Maya wants Leo’s sweater but Leo wants my hoodie, the app can find a three-way swap and hold all three items while we confirm.
 
