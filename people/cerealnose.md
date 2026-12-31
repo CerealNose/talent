@@ -3,10 +3,9 @@ github: CerealNose
 name: CerealNose
 headline: Python tools for testing AI systems and connecting them to real workflows
 availability: open-to-offers
-open_to: collaboration, research
+open_to: contract, consulting, collaboration, research
 work_mode: remote
 areas: Python, PyTorch, model evaluation, MCP
-links: https://github.com/CerealNose/AWARE
 ---
 
 ## What I can do for you
@@ -24,4 +23,4 @@ I run AWARE, an open research project on memory and adaptation. One question Iâ
 
 ## How to reach me
 
-Open an issue on AWARE with what youâ€™re working on and what youâ€™d like to test.
+For remote contract work, consulting or research collaborations, [contact me through JarvisApps](https://cerealnose.github.io/AWARE/jarvisapps/). Rates available on request.
